@@ -1,0 +1,8 @@
+# Codigo ficticio do teste H1 B5 (nada da loja).
+
+
+def soma(a, b): return a + b
+
+
+def media(valores): return sum(valores) / len(valores)
+  
