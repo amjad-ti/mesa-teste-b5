@@ -6,3 +6,6 @@ def soma(a, b): return a + b
 
 def media(valores): return sum(valores) / len(valores)
   
+
+
+def subtrair(a, b): return a - b
